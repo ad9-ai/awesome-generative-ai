@@ -207,6 +207,7 @@ Contributions to this list are welcome. Before submitting your suggestions, plea
 
 ### Developer tools
 
+- [AgentDo](https://ad9.ai/en/) - Native Rust desktop AI workspace for Windows & macOS featuring a side-by-side Context Deck, 1-click setup/repair for 22 local AI tools (Claude Code, OpenClaw, Cherry Studio, SillyTavern, Cursor, Ollama), 1-second SHA-256 config rollback, and offline AI Coding Wrapped (`$0` forever BYOK local core).
 - [Cohere](https://cohere.com/) - Cohere provides access to advanced Large Language Models and NLP tools.
 - [Haystack](https://haystack.deepset.ai/) - A framework for building NLP applications (e.g. agents, semantic search, question-answering) with language models.
 - [LangChain](https://langchain.com/) - A framework for developing applications powered by language models.
